@@ -26,6 +26,16 @@ describe("Home", () => {
     ).toBeInTheDocument();
   });
 
+  it("shows the app version from package.json", () => {
+    render(
+      <MemoryRouter>
+        <Home />
+      </MemoryRouter>,
+    );
+    expect(__APP_VERSION__).toMatch(/^\d+\.\d+\.\d+$/);
+    expect(screen.getByText(`v${__APP_VERSION__}`)).toBeInTheDocument();
+  });
+
   it("renders a Trip maps link to /maps", () => {
     render(
       <MemoryRouter>
