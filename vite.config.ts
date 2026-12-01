@@ -48,6 +48,11 @@ export default defineConfig({
           "**/itineraries/andalucia-backup.md",
         ],
         navigateFallback: "/index.html",
+        // autoUpdate only sets these itself when injectRegister is "auto".
+        // Without them a new worker waits until every tab and the installed
+        // app are closed, which on Android can be never.
+        skipWaiting: true,
+        clientsClaim: true,
       },
     }),
   ],
