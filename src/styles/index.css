@@ -446,7 +446,7 @@ body {
 
   .trip-row__body {
     flex: 1;
-    padding: 10px 0px 10px 16px;
+    padding: 10px 0px 10px 12px;
   }
 
   .trip-row__title {
@@ -458,7 +458,7 @@ body {
   }
 
   .trip-row__right {
-    padding: 12px 14px;
+    padding: 10px 10px;
   }
 
   /* Itinerary page mobile — unchanged from before */
