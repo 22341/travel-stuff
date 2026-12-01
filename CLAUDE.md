@@ -12,6 +12,10 @@ Personal travel site (React 19 + Vite + React Router 8, TypeScript 6), deployed 
   - `url: ""` renders a disabled, non-clickable pill (no "coming soon" text, styling alone signals it). Real URLs open in a new tab.
   - The owner uses Google My Maps `/edit?mid=…` links on purpose. Don't convert them to `/viewer`.
 - Some itinerary files are gitignored on purpose (`mum.md`, `andalucia-backup.md`).
+- **PWA**: `vite-plugin-pwa` in `vite.config.ts` (`autoUpdate`) precaches the app shell, icons and every `public/itineraries/*.md`, so the installed app works offline.
+  - The gitignored itineraries are in `globIgnores`. Add any new private file there too.
+  - Icons are PNGs in `public/icons/` (lavender globe: navy lucide `Globe2` on `#f0eef8`), rendered from SVG with headless Chrome.
+  - `vercel.json`'s rewrite excludes the PWA files (`icons/`, `manifest.webmanifest`, `sw.js`, `workbox-*`, `registerSW.js`). Keep that list in step if the output files change.
 
 ## Styling
 

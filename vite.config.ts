@@ -1,8 +1,48 @@
 import { defineConfig } from "vitest/config";
 import react from "@vitejs/plugin-react";
+import { VitePWA } from "vite-plugin-pwa";
 
 export default defineConfig({
-  plugins: [react()],
+  plugins: [
+    react(),
+    // Installable app ("Install app" in Chrome on Android, "Add to Home Screen"
+    // on iOS). Every itinerary is precached so all trips open offline; each
+    // deploy ships a new service worker that refreshes the cache and reloads.
+    VitePWA({
+      registerType: "autoUpdate",
+      includeManifestIcons: false, // already matched by globPatterns below
+      manifest: {
+        id: "/",
+        name: "Travel Itineraries",
+        short_name: "Travel",
+        description: "Trip itineraries and maps",
+        start_url: "/",
+        scope: "/",
+        display: "standalone",
+        background_color: "#f0eef8",
+        theme_color: "#f0eef8",
+        icons: [
+          { src: "/icons/icon-192.png", sizes: "192x192", type: "image/png" },
+          { src: "/icons/icon-512.png", sizes: "512x512", type: "image/png" },
+          {
+            src: "/icons/icon-maskable-512.png",
+            sizes: "512x512",
+            type: "image/png",
+            purpose: "maskable",
+          },
+        ],
+      },
+      workbox: {
+        globPatterns: ["**/*.{js,css,html,ico,png,svg,md}"],
+        // Gitignored on purpose, so never deployed; keep local builds the same.
+        globIgnores: [
+          "**/itineraries/mum.md",
+          "**/itineraries/andalucia-backup.md",
+        ],
+        navigateFallback: "/index.html",
+      },
+    }),
+  ],
   assetsInclude: ["**/*.md"],
   test: {
     environment: "jsdom",

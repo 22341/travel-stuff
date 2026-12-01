@@ -1,5 +1,8 @@
 {
   "rewrites": [
-    { "source": "/((?!itineraries|favicon.ico|assets).*)", "destination": "/" }
+    {
+      "source": "/((?!itineraries|favicon.ico|assets|icons/|manifest.webmanifest|sw.js|workbox-|registerSW.js).*)",
+      "destination": "/"
+    }
   ]
 }

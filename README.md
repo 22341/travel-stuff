@@ -34,6 +34,7 @@ npm run preview
 travel-stuff/
 ├── public/
 │   ├── favicon.ico
+│   ├── icons/              # App icons (home screen, maskable, Apple touch)
 │   └── itineraries/        # Markdown file for each trip ({slug}.md)
 ├── src/
 │   ├── data/
@@ -55,7 +56,7 @@ travel-stuff/
 ├── tsconfig.json
 ├── tsconfig.node.json
 ├── vercel.json             # Vercel SPA routing config
-└── vite.config.ts
+└── vite.config.ts          # Includes the PWA (app manifest + service worker) setup
 ```
 
 ## Adding a New Trip
@@ -105,6 +106,17 @@ The `vercel.json` file handles SPA routing so direct links to `/estonia`, `/port
 ## Updating Itineraries
 
 Simply edit the markdown files in `public/itineraries/`. Changes will be reflected immediately in development, and after a rebuild in production.
+
+## Installing as an App
+
+The site is an installable PWA (Progressive Web App), built by `vite-plugin-pwa` in `vite.config.ts`.
+
+- **Android**: open the site in Chrome, then menu → **Install app**.
+- **iPhone**: open it in Safari, then Share → **Add to Home Screen**.
+
+Nothing needs reinstalling. Every deploy ships a new service worker, and the app refreshes itself the next time it opens with a connection. Every itinerary is saved to the phone on install, so all trips open offline.
+
+The service worker only runs in a production build, so use `npm run build && npm run preview` to test it locally.
 
 ---
 
