@@ -27,7 +27,7 @@ Personal travel site (React 19 + Vite + React Router 8, TypeScript 6), deployed 
 - Shared pieces to reuse:
   - Sub-pages copy the itinerary page's `<nav><Link to="/" className="back-button">← Back to Home</Link></nav>`.
   - `.maps-link` is the pill used on Home (white, outlined) and `/maps` (`--solid` purple, `--soon` disabled).
-  - `.back-button` uses the same white outlined pill style, about 40px tall on mobile (0.875rem text).
+  - `.back-button` uses the same white outlined pill style, about 40px tall on mobile (0.875rem text). Home's "Trip maps" pill is sized to match (`.home-page .maps-link`). The `/maps` pills stay compact (about 36px) on purpose.
   - Uppercase small section headings (`.year-heading`, `.maps-group__heading`).
 - Layout: `.container` max-width 1200px on every page. Home's trip list is narrower (700px).
 - Icons come from `lucide-react` (`Globe2`, `MapIcon`; import `MapIcon`, not `Map`, to avoid shadowing the JS global).

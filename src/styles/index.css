@@ -66,6 +66,11 @@ body {
   outline: none;
 }
 
+/* Home's "Trip maps" pill: same ~40px size as .back-button (/maps pills stay compact) */
+.home-page .maps-link {
+  padding: 0.55rem 1rem;
+}
+
 .maps-link__icon {
   width: 1.1em;
   height: 1.1em;
@@ -421,6 +426,10 @@ body {
 
   .home-heading {
     margin-bottom: 1.3rem;
+  }
+
+  .home-page .maps-link {
+    font-size: 0.875rem;
   }
 
   .year-heading {
