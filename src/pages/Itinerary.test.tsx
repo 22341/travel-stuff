@@ -162,6 +162,55 @@ describe("Itinerary", () => {
     });
   });
 
+  it("does not show an error when switching trips cancels the previous load", async () => {
+    mockSlug = "test-trip-future";
+    let resolveSecondTrip: (value: Partial<Response>) => void = () => {};
+    vi.stubGlobal(
+      "fetch",
+      vi.fn((url: string, init: RequestInit) =>
+        url.includes("test-trip-future")
+          ? // First trip never arrives; it rejects like a real fetch when aborted
+            new Promise((_, reject) => {
+              init.signal?.addEventListener("abort", () =>
+                reject(new DOMException("Aborted", "AbortError")),
+              );
+            })
+          : new Promise((resolve) => {
+              resolveSecondTrip = resolve;
+            }),
+      ),
+    );
+
+    const { rerender } = render(
+      <MemoryRouter>
+        <Itinerary />
+      </MemoryRouter>,
+    );
+
+    // Switch trips mid-load: the first fetch is aborted and rejects
+    mockSlug = "test-trip-past";
+    rerender(
+      <MemoryRouter>
+        <Itinerary />
+      </MemoryRouter>,
+    );
+
+    await waitFor(() => expect(fetch).toHaveBeenCalledTimes(2));
+    expect(
+      screen.queryByText(/error loading itinerary/i),
+    ).not.toBeInTheDocument();
+    expect(screen.getByText(/loading/i)).toBeInTheDocument();
+
+    resolveSecondTrip({
+      ok: true,
+      text: () => Promise.resolve("# Past Trip"),
+    });
+    expect(await screen.findByText("# Past Trip")).toBeInTheDocument();
+    expect(
+      screen.queryByText(/error loading itinerary/i),
+    ).not.toBeInTheDocument();
+  });
+
   describe("links in itinerary content", () => {
     // Stops jsdom attempting (unimplemented) navigation for clicks we don't intercept
     const blockNavigation = (e: MouseEvent) => e.preventDefault();
