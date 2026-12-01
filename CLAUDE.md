@@ -21,12 +21,13 @@ Personal travel site (React 19 + Vite + React Router 8, TypeScript 6), deployed 
 
 - All CSS is in [src/styles/index.css](src/styles/index.css), plain classes with BEM-ish modifiers (`maps-link--solid`). Light theme only, no dark mode.
 - Palette (lavender/purple family):
-  - `#f0eef8` page background · `#2a1f6e` headings, back button · `#2f0d68` hover/dark accents · `#7c6fcd` icon accent · `#d8d0ee` borders/dividers
+  - `#f0eef8` page background · `#2a1f6e` headings, pill text · `#2f0d68` hover/dark accents · `#7c6fcd` icon accent · `#d8d0ee` borders/dividers
   - `#6a5cc4` map pill (white text, 5.33:1), hover `#4e4199`
   - Any text-on-colour combination must meet WCAG AA (4.5:1). Check the ratio before proposing a colour.
 - Shared pieces to reuse:
   - Sub-pages copy the itinerary page's `<nav><Link to="/" className="back-button">← Back to Home</Link></nav>`.
   - `.maps-link` is the pill used on Home (white, outlined) and `/maps` (`--solid` purple, `--soon` disabled).
+  - `.back-button` uses the same white outlined pill style, about 40px tall on mobile (0.875rem text).
   - Uppercase small section headings (`.year-heading`, `.maps-group__heading`).
 - Layout: `.container` max-width 1200px on every page. Home's trip list is narrower (700px).
 - Icons come from `lucide-react` (`Globe2`, `MapIcon`; import `MapIcon`, not `Map`, to avoid shadowing the JS global).

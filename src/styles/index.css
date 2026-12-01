@@ -199,24 +199,37 @@ body {
   padding-bottom: 2rem;
 }
 
+/* Outlined pill, matching Home's .maps-link */
 .back-button {
   display: inline-flex;
   align-items: center;
-  gap: 0.5rem;
-  background: #2a1f6e;
-  color: white;
-  padding: 0.8rem 1.5rem;
-  border: none;
-  border-radius: 8px;
-  font-size: 1rem;
-  cursor: pointer;
+  gap: 0.4rem;
+  background: white;
+  color: #2a1f6e;
+  font-size: 0.95rem;
+  font-weight: 500;
+  padding: 0.55rem 1rem;
+  border: 1px solid #d8d0ee;
+  border-radius: 100px;
+  box-shadow: 0 1px 3px rgba(42, 31, 110, 0.08);
   margin: 2rem 0;
-  transition: background 0.3s ease;
   text-decoration: none;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
 }
 
-.back-button:hover {
-  background: #2f0d68;
+.back-button:hover,
+.back-button:focus-visible {
+  border-color: #7c6fcd;
+  box-shadow: 0 4px 12px rgba(42, 31, 110, 0.15);
+  transform: translateY(-1px);
+}
+
+.back-button:focus-visible {
+  outline: 2px solid #2a1f6e;
+  outline-offset: 2px;
 }
 
 .itinerary-content {
@@ -429,6 +442,7 @@ body {
   /* Itinerary page mobile — unchanged from before */
   .back-button {
     margin: 1rem 0;
+    font-size: 0.875rem; /* ~40px tall: Material's standard button height */
   }
 
   .itinerary-content {
