@@ -15,7 +15,8 @@ Personal travel site (React 19 + Vite + React Router 8, TypeScript 6), deployed 
 - **PWA**: `vite-plugin-pwa` in `vite.config.ts` (`autoUpdate`) precaches the app shell, icons and every `public/itineraries/*.md`, so the installed app works offline.
   - The gitignored itineraries are in `globIgnores`. Add any new private file there too.
   - Icons are PNGs in `public/icons/` (lavender globe: navy lucide `Globe2` on `#f0eef8`), rendered from SVG with headless Chrome.
-  - `vercel.json`'s rewrite excludes the PWA files (`icons/`, `manifest.webmanifest`, `sw.js`, `workbox-*`, `registerSW.js`). Keep that list in step if the output files change.
+  - The service worker is registered in `src/main.tsx` via `virtual:pwa-register` (`injectRegister: false`). The page reloads itself when a new deploy's worker activates, and it checks for updates on every `visibilitychange` (Android resumes PWAs from memory without relaunching them).
+  - `vercel.json`'s rewrite excludes the PWA files (`icons/`, `manifest.webmanifest`, `sw.js`, `workbox-*`). Keep that list in step if the output files change.
 
 ## Styling
 

@@ -10,6 +10,7 @@ export default defineConfig({
     // deploy ships a new service worker that refreshes the cache and reloads.
     VitePWA({
       registerType: "autoUpdate",
+      injectRegister: false, // registered in src/main.tsx via virtual:pwa-register
       includeManifestIcons: false, // already matched by globPatterns below
       manifest: {
         id: "/",
