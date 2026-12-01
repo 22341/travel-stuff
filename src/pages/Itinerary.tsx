@@ -111,12 +111,20 @@ function Itinerary() {
           </div>
         )}
         {state.status === "loaded" && (
-          <div
-            className="itinerary-content"
-            // eslint-disable-next-line @eslint-react/dom-no-dangerously-set-innerhtml -- html is DOMPurify-sanitised above
-            dangerouslySetInnerHTML={{ __html: state.html }}
-            onClick={handleContentClick}
-          />
+          <>
+            <div
+              className="itinerary-content"
+              // eslint-disable-next-line @eslint-react/dom-no-dangerously-set-innerhtml -- html is DOMPurify-sanitised above
+              dangerouslySetInnerHTML={{ __html: state.html }}
+              onClick={handleContentClick}
+            />
+            {/* Long pages: a second way home so the end isn't a dead end */}
+            <div>
+              <Link to="/" className="back-button">
+                ← Back to Home
+              </Link>
+            </div>
+          </>
         )}
       </div>
     </main>

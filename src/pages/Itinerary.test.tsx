@@ -78,7 +78,7 @@ describe("Itinerary", () => {
     });
   });
 
-  it("renders back to home link when trip exists and content loads", async () => {
+  it("renders back to home links above and below the content once it loads", async () => {
     mockSlug = "test-trip-future";
     vi.stubGlobal(
       "fetch",
@@ -96,11 +96,30 @@ describe("Itinerary", () => {
       </MemoryRouter>,
     );
 
-    await waitFor(() => {
-      expect(
-        screen.getByRole("link", { name: /back to home/i }),
-      ).toBeInTheDocument();
-    });
+    await screen.findByText("# Porto");
+    const backLinks = screen.getAllByRole("link", { name: /back to home/i });
+    expect(backLinks).toHaveLength(2);
+    for (const link of backLinks) {
+      expect(link).toHaveAttribute("href", "/");
+    }
+  });
+
+  it("shows only the top back to home link while loading", () => {
+    mockSlug = "test-trip-future";
+    vi.stubGlobal(
+      "fetch",
+      vi.fn(() => new Promise(() => {})),
+    );
+
+    render(
+      <MemoryRouter>
+        <Itinerary />
+      </MemoryRouter>,
+    );
+
+    expect(screen.getAllByRole("link", { name: /back to home/i })).toHaveLength(
+      1,
+    );
   });
 
   it("sets document title when trip is loaded", async () => {
