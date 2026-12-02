@@ -2,10 +2,10 @@
 
 ## Overview
 **Total Duration:** 34 days  
-**Countries:** UK, Singapore, Australia  
+**Countries:** UK, Singapore, Australia, Malaysia (arrival only)  
 **Travel Style:** Urban exploration, coastal beauty, wine regions, and island cruising  
 **Start Date:** Wed 6 Jan 2027  
-**End Date:** Mon 8 Feb 2027
+**End Date:** Mon 8 Feb 2027 (solo travel ends on arrival in Kuala Lumpur)
 
 ---
 
@@ -29,6 +29,8 @@
 **Arrive:** Sat 9 Jan 2027 at 15:55  
 **Depart:** Tue 12 Jan 2027  
 * **Booked hotel:** KINN Studios, Chinatown - £260 (3 nights total)
+* **Getting there (Sat 9 Jan, arrive 15:55):** MRT from Changi via Tanah Merah, then the East-West Line to Outram Park (about 286m from the hotel) - roughly 45-55 minutes. Taxi from about S$20 if you're tired
+* **Getting away (Tue 12 Jan, Scoot 07:15 from Terminal 1):** First trains to the airport leave around 5:20am, which is too late. Book a taxi/Grab for about 04:00 (midnight surcharge applies); KINN has no airport transfer
 * Marina Bay Sands and Gardens by the Bay
 * Explore Chinatown, Little India, and Arab Street
 * Hawker centre food tours (try Maxwell Food Centre)
@@ -49,6 +51,9 @@
 **Arrive:** Tue 12 Jan 2027 at 18:50  
 **Depart:** Fri 15 Jan 2027  
 * **Booked hotel:** Kith Hotel, Darling Harbour - £275 (3 nights total)
+* **Getting there (Tue 12 Jan, arrive 18:50 at Terminal 1):** Uber/taxi to Pyrmont, roughly A$45-65 and 20-35 minutes - easiest with luggage. Cheaper: train to Town Hall, then walk or light rail
+* **Getting away (Fri 15 Jan, Jetstar 13:55 from Terminal 2):** Leave about 11:30 by Uber (roughly A$45-65)
+* **Laundry:** None on site. Nearest laundrette: LaundryMate Self Serve, Harris St, Pyrmont (about 2 minutes' walk, open 24 hours, card payment)
 * Sydney Opera House and Harbour Bridge
 * Bondi Beach and coastal walk to Coogee
 * The Rocks historic area
@@ -65,8 +70,11 @@
 **Arrive:** Fri 15 Jan 2027  
 **Depart:** Mon 18 Jan 2027  
 * **Booked hotel:** Meriton Suites Herschel Street - £327 (3 nights total)
+* **Getting there (Fri 15 Jan, arrive 14:25):** Airtrain from the Domestic Terminal to Roma Street (28 minutes, about A$19-22), then a short walk. Uber about A$35-45
+* **Getting away (Mon 18 Jan):** Uber/taxi to Hanworth House, East Brisbane for The Great Southern check-in - book for about 07:30 (see Phase 3)
+* **Laundry:** Washer and dryer in every suite, included
 * **Planned (tickets not yet bought):** Big Bash League - Brisbane Heat v Sydney Thunder, The Gabba, Sun 17 Jan 2027
-  * Start time to confirm: The Gabba's event page shows 18:15 (gates 16:45), but some listings show 19:15 - check on Ticketek before buying
+  * Start 18:15 Brisbane time (gates 16:45) - the 19:15 shown on some listings is Sydney/Melbourne time (AEDT)
   * Ticketek is the only authorised ticket agent
 * **Note:** The Great Southern does not leave from Roma Street - see Phase 3 for the check-in location
 * South Bank Parklands and Streets Beach
@@ -81,11 +89,12 @@
 ## Phase 3: The Great Southern Railway Journey (3 nights)
 
 ### The Great Southern Train: Brisbane → Adelaide
-**Depart:** Mon 18 Jan 2027 (late afternoon)  
+**Depart:** Mon 18 Jan 2027 (morning - check-in 7:00-8:45am in past seasons)  
 **Arrive:** Thu 21 Jan 2027 (morning)  
 * **Duration:** 3 days, 3 nights on board
 * **Booked:** Gold Single Cabin - £1,716.40 (Booking ref: JBR742033)
-* **Check-in:** Past departures have checked in at Hanworth House, East Brisbane (opening around 7am), then transferred by coach to the train at Acacia Ridge - confirm this year's times on your booking documents
+* **Check-in:** Make your own way to Hanworth House, 109 Lytton Rd, East Brisbane (check-in 7:00-8:45am in past seasons; no transfer from hotels). Complimentary coaches then run to the rail terminal at Acacia Ridge. One agent page lists a different venue (The Hills of Rivermakers, 82 Colmslie Rd, Morningside) - confirm venue and times on your booking documents
+* **Arrival in Adelaide:** No Gold Service transfer - take a taxi from Adelaide Parklands Terminal (about 3km to the CBD)
 * Route runs down the NSW coast via Coffs Harbour rather than through the outback; excursion stops vary by year, so check your booking documents
 * All meals included on train
 * Off Train Excursions included in the fare
@@ -100,6 +109,9 @@
 **Arrive:** Thu 21 Jan 2027  
 **Depart:** Sun 24 Jan 2027  
 * **Booked hotel:** Hotel Grand Chancellor Adelaide - £271 (3 nights total)
+* **Getting there (Thu 21 Jan, morning):** Taxi from Adelaide Parklands Terminal (about 3km, around A$15). Ask the hotel about early check-in or luggage storage
+* **Getting away (Sun 24 Jan, Virgin VA226 at 14:50):** Leave about 12:15. Uber about A$20, taxi about A$25, or JetBus J1/J2 from Currie Street (about A$5, 20-25 minutes)
+* **Laundry:** No self-service. Hotel laundry service Mon-Sat (hand in before 9am, returned after 5pm the same day, charges apply). Nearest laundrette: Evie's Express Laundry, Franklin St (about 700m, open 6am-midnight)
 * Adelaide Central Market for local produce
 * Adelaide Botanic Garden
 * Glenelg Beach via historic tram
@@ -117,6 +129,9 @@
 **Arrive:** Sun 24 Jan 2027  
 **Depart:** Fri 29 Jan 2027  
 * **Booked hotel:** Vibe Hotel Docklands - £524 (5 nights total)
+* **Getting there (Sun 24 Jan, arrive 16:40 at Terminal 3):** SkyBus to Southern Cross (A$25.90, every 10-15 minutes), then a short tram or taxi (Docklands is in the Free Tram Zone). Uber direct from about A$50
+* **Getting away (Fri 29 Jan, Virgin VA845 at 13:00):** Leave about 10:15. SkyBus from Southern Cross (runs 4am-1am) or Uber
+* **Laundry:** No self-service; paid hotel laundry service. Nearest laundrette: Ozone Clean Laundrette, Caravel Lane (about 200m, open 6am-11pm, card only - bring your own detergent)
 * **Booked - Australian Open (Rod Laver Arena):**
   * Mon 25 Jan 2027 - £68.68
   * Wed 27 Jan 2027 - £144.85
@@ -144,6 +159,9 @@
 **Arrive:** Fri 29 Jan 2027  
 **Depart:** Sat 30 Jan 2027  
 * **Booked hotel:** Rydges Sydney Central - £122 (1 night total)
+* **Getting there (Fri 29 Jan, arrive about 14:25):** Train from Domestic Airport station to Central (about 13 minutes), then a 5-10 minute walk. Virgin arrivals may use Terminal 3 while T2 is being rebuilt
+* **Getting away (Sat 30 Jan):** Transfer to the cruise terminal - to add once your ship and terminal are confirmed
+* **Laundry:** No self-service; paid hotel laundry service (price on request). Nearest laundrette: Reservoir St Self Service Laundry, Surry Hills (about 2 minutes' walk, open 6am-midnight)
 * Relaxation day before cruise
 * Darling Harbour and Barangaroo
 * Check-in for cruise in evening
@@ -164,6 +182,9 @@
 **Arrive:** Sun 7 Feb 2027  
 **Depart:** Mon 8 Feb 2027  
 * **Booked hotel:** Park Regis City Centre Sydney - £131 (1 night total)
+* **Getting there (Sun 7 Feb):** From the cruise terminal - to add once your ship and terminal are confirmed
+* **Getting away (Mon 8 Feb, MH250 at 10:25 from Terminal 1):** Train from Town Hall station (close to the hotel) to the International Terminal, about 13 minutes - leave about 06:45. Avoids Monday-morning road traffic
+* **Laundry:** Self-service laundry on Level 45 - about A$4 a wash, powder about A$1 (dryer cost not confirmed)
 * Final day in Sydney - last-minute shopping
 * Farewell dinner at Circular Quay
 * Rest before flight to Kuala Lumpur
@@ -173,7 +194,7 @@
 **Arrive:** Mon 8 Feb 2027 at 16:00
 * **Booked:** Malaysia Airlines MH250 - £441.88
 * Flight time: approximately 8 hours
-* **To confirm:** Onward travel from Kuala Lumpur - no hotel or onward/home flight listed yet
+* **Note:** Solo travel ends on arrival in Kuala Lumpur - the onward leg is being organised by someone else
 
 ---
 
@@ -254,5 +275,5 @@
 * **Travel Insurance:** Essential for 34-day trip including cruise
 * **Best Time:** January-February is Australian summer - perfect for beaches and outdoor activities
 * **Currency:** Singapore Dollar (SGD) and Australian Dollar (AUD) - notify your bank
-* **SIM Card:** Consider buying local SIMs in Singapore and Australia for data
+* **Data:** Covered by your global eSIM - no local SIMs needed
 * **Packing:** Summer clothes, but bring a light jacket for air-conditioned spaces and The Great Southern train
