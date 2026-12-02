@@ -1,0 +1,24 @@
+# axe Accessibility Linter (VS Code extension).
+# Every rule is on by default. Don't add `tags`: it disables any rule without a listed tag.
+
+rules:
+  # Markdown only. Worth knowing about in itineraries, but not an error.
+  heading-order: warn
+
+# Lint React Router's <Link to="…"> as <a href="…">.
+# Only the attributes listed here are passed on to the rules.
+global-components:
+  Link:
+    element: a
+    attributes:
+      - to: href
+      - aria-*
+      - role
+      - tabindex
+      - title
+
+# Generated files. Patterns need a "/" to match in VS Code.
+exclude:
+  - "**/node_modules/**"
+  - "**/dist/**"
+  - "**/coverage/**"
