@@ -73,7 +73,7 @@ travel-stuff/
   tentative: true,          // Optional: dates not confirmed, shows start month instead of countdown
   tags: ["Rail", "2 days"], // Optional info pills
   description: "Paris",     // Trip description
-  accentColor: "#87048b"    // Accent colour to use
+  accentColor: "#87048b"    // Accent color to use
 }
 ```
 
