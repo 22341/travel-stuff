@@ -173,7 +173,7 @@
 
 - **Tokyo:** 1 night _Arrive: Wed 31 Mar 2027_
   - _**Booked hotel:**_ [APA Hotel Yamanote Otsuka Ekimae Tower](https://www.booking.com/hotel/jp/apa-yamanote-otsuka-eki-tower.html) - £90/night
-  - Free afternoon, then baseball?
+  - Free afternoon, then Tokyo Yakult Swallows vs Yomiuri Giants baseball at Meiji Jingu Stadium (evening)
 
 ---
 
