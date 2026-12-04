@@ -160,7 +160,7 @@
 - **Kobe:** 2 nights _Arrive: Sat 27 Mar 2027_
   - _**Booked hotel:**_ [APA Hotel Kobe Sannomiya Ekimae](https://www.booking.com/hotel/jp/apa-hotel-kobe-sannomiya-ekimae.html) - £48/night
   - Kitano-cho historic district with Western-style houses, Nunobiki Herb Gardens and ropeway, Kobe beef dinner
-  - Kobe Port Tower and Harborland waterfront, Nankinmachi Chinatown, Mt. Rokko for the night view
+  - Kobe Port Tower and Harborland waterfront, Nankinmachi Chinatown, then Grand Sumo March Tournament final day (senshuraku) at EDION Arena Osaka (afternoon)
 
 ### Hokuriku Region
 
