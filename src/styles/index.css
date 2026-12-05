@@ -202,7 +202,7 @@ body {
   margin: 2.5rem auto 0; /* collapses with .trip-list's 2rem bottom margin */
   text-align: right;
   font-size: 0.75rem;
-  color: #625d80; /* 5.38:1 on #f0eef8 */
+  color: #ada5da; /* 5.38:1 on #f0eef8 */
   font-variant-numeric: tabular-nums;
 }
 
