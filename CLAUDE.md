@@ -11,6 +11,7 @@ Personal travel site (React 19 + Vite + React Router 8, TypeScript 6), deployed 
   - Headings are free text and deliberately **not** linked to `trips.ts`. The same map can appear in several groups (e.g. London as a departure stop).
   - `url: ""` renders a disabled, non-clickable pill (no "coming soon" text, styling alone signals it). Real URLs open in a new tab.
   - The owner uses Google My Maps `/edit?mid=…` links on purpose. Don't convert them to `/viewer`.
+- **Not for search engines**: `vercel.json` sends `X-Robots-Tag: noindex, nofollow` on every path (covers the raw `.md` files too), backed up by a robots meta tag in `index.html`. Don't add a `robots.txt` `Disallow`: it stops crawlers from seeing the noindex.
 - Some itinerary files are gitignored on purpose (`mum.md`, `andalucia-backup.md`).
 - **PWA**: `vite-plugin-pwa` in `vite.config.ts` (`autoUpdate`) precaches the app shell, icons and every `public/itineraries/*.md`, so the installed app works offline.
   - The gitignored itineraries are in `globIgnores`. Add any new private file there too.
