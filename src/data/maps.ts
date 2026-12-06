@@ -120,12 +120,12 @@ export const mapGroups: MapGroup[] = [
         url: "https://www.google.com/maps/d/edit?mid=1f0_xwSvhobx6F8AC3g85VAXZK4XmYPc&usp=sharing",
       },
       {
-        title: "Himeji",
-        url: "https://www.google.com/maps/d/edit?mid=1uxEbJ2wEmqoXF7LGO2qWi3UUkkple_k&usp=sharing",
-      },
-      {
         title: "Kobe",
         url: "https://www.google.com/maps/d/edit?mid=1XCkSGG3WlUBtU2DIhBkkWGW1gYoKDuE&usp=sharing",
+      },
+      {
+        title: "Osaka",
+        url: "https://www.google.com/maps/d/edit?mid=1ciIYE3d1Kl0YHrPZ4tNR7ARPSio1C-U&usp=sharing",
       },
       {
         title: "Kanazawa",
