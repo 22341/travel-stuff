@@ -400,7 +400,7 @@
 
 - **Meals & Drinks:** £50/day = £3,800 total
 - **Activities & Attractions:** £15/day = £1,140 total
-- **Visas:** £30 total (Cambodia e-Visa)
+- **Visas:** £23 total (Cambodia e-Visa)
 - **Travel Insurance:** £239 total (Holiday Extras)
 - **Airalo Asia eSIM:** £55 total
 - **Shopping & Souvenirs:** £300 total
@@ -409,8 +409,8 @@
 ### Complete Trip Budget
 
 **Core Costs (Accommodation + Transportation):** £7,534  
-**Additional Expenses:** £6,324 total  
-**Total Trip Budget:** £13,858
+**Additional Expenses:** £6,317 total  
+**Total Trip Budget:** £13,851
 
 ---
 
@@ -419,7 +419,7 @@
 | Country     | Stay Limit                          | Special Requirement                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 | ----------- | ----------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Malaysia    | 90 Days                             | Must submit the [MDAC (Digital Arrival Card)](https://imigresen-online.imi.gov.my/mdac/main) 3 days before arrival.                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| Cambodia    | 30 Days (e-Visa)                    | [e-Visa](https://www.evisa.gov.kh/) required (approx. £30). Also must complete [e-Arrival Card](https://arrival.gov.kh/) within 7 days before arrival (free).                                                                                                                                                                                                                                                                                                                                                                                   |
+| Cambodia    | 30 Days (e-Visa)                    | [e-Visa](https://www.evisa.gov.kh/) required (approx. £23). Also must complete [e-Arrival Card](https://arrival.gov.kh/) within 7 days before arrival (free).                                                                                                                                                                                                                                                                                                                                                                                   |
 | Vietnam     | 45 Days                             | UK citizens are visa-free for up to 45 days (in place since August 2023), including entry by land/river border. Check the departure date stamped in your passport on arrival is 45 days later - it can't be corrected afterwards.                                                                                                                                                                                                                                                                                                               |
 | Taiwan      | 90 Days                             | Must complete an [Online Arrival Card](https://twac.immigration.gov.tw/) within 72 hours before arrival.                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | Philippines | 30 Days                             | Must register on the [eTravel platform](https://etravel.gov.ph/) within 72 hours before arrival.                                                                                                                                                                                                                                                                                                                                                                                                                                                |
