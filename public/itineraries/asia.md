@@ -154,9 +154,8 @@
 
 - **Kobe:** 2 nights _Arrive: Thu 25 Mar 2027_
   - _**Booked hotel:**_ [APA Hotel Kobe Sannomiya Ekimae](https://www.booking.com/hotel/jp/apa-hotel-kobe-sannomiya-ekimae.html) - £46/night
-  - Kitano-cho historic district with Western-style houses, Nunobiki Herb Gardens and ropeway, Kobe beef dinner
-  - Day trip to Himeji: Himeji Castle (UNESCO World Heritage Site) and Kokoen Garden, Mount Shosha ropeway and Engyoji Temple
-  - Kobe Port Tower and Harborland waterfront, Nankinmachi Chinatown
+  - Kitano-cho historic district with Western-style houses, Nunobiki Herb Gardens and ropeway, Kobe beef dinner / Nankinmachi Chinatown
+  - Half-day trip to Himeji: Himeji Castle (UNESCO World Heritage Site) and Kokoen Garden, Mount Shosha ropeway and Engyoji Temple.
 
 - **Osaka:** 2 nights _Arrive: Sat 27 Mar 2027_
   - _**Booked hotel:**_ [APA Hotel & Resort Midosuji Hommachi Ekimae Tower](https://www.booking.com/hotel/jp/apahoteru-rizoto-yu-tang-jin-ben-ting-yi-tawa.html) - £58/night
@@ -323,22 +322,22 @@
 
 ### Trains
 
-| Date       | Route                   | Travel Time        |       Cost | Bkd |
-| ---------- | ----------------------- | ------------------ | ---------: | :-: |
-| Sat 6 Feb  | Leeds → London          | 12:10, 2.5 hours   |        £22 | ✅  |
-| Sun 28 Feb | Hue → Hanoi (overnight) | 20:35, 14-15 hours |       £245 | ✅  |
-| Sat 20 Mar | Tokyo → Okayama         | 3.5 hours          |       £119 |     |
-| Mon 22 Mar | Okayama → Fukuoka       | 2 hours            |        £96 |     |
-| Thu 25 Mar | Fukuoka → Kobe          | 2 hours 15 mins    |        £95 |     |
-| Sat 27 Mar | Kobe → Osaka            | 25 mins            |         £2 |     |
-| Mon 29 Mar | Osaka → Kanazawa        | 2.5 hours          |        £66 |     |
-| Wed 31 Mar | Kanazawa → Tokyo        | 3 hours            |       £123 |     |
-| Fri 9 Apr  | Hong Kong → Guilin      | 3.5 hours          |        £50 |     |
-| Mon 12 Apr | Guilin → Chengdu        | 5.5 hours          |        £50 |     |
-| Fri 16 Apr | Chengdu → Xi'an         | 4 hours            |        £35 |     |
-| Sun 18 Apr | Xi'an → Beijing         | 4.5 hours          |        £60 |     |
-| Fri 23 Apr | London → Leeds          | 12:40, 2.5 hours   |        £29 | ✅  |
-| **Total**  |                         |                    |   **£992** |     |
+| Date       | Route                   | Travel Time        |     Cost | Bkd |
+| ---------- | ----------------------- | ------------------ | -------: | :-: |
+| Sat 6 Feb  | Leeds → London          | 12:10, 2.5 hours   |      £22 | ✅  |
+| Sun 28 Feb | Hue → Hanoi (overnight) | 20:35, 14-15 hours |     £245 | ✅  |
+| Sat 20 Mar | Tokyo → Okayama         | 3.5 hours          |     £119 |     |
+| Mon 22 Mar | Okayama → Fukuoka       | 2 hours            |      £96 |     |
+| Thu 25 Mar | Fukuoka → Kobe          | 2 hours 15 mins    |      £95 |     |
+| Sat 27 Mar | Kobe → Osaka            | 25 mins            |       £2 |     |
+| Mon 29 Mar | Osaka → Kanazawa        | 2.5 hours          |      £66 |     |
+| Wed 31 Mar | Kanazawa → Tokyo        | 3 hours            |     £123 |     |
+| Fri 9 Apr  | Hong Kong → Guilin      | 3.5 hours          |      £50 |     |
+| Mon 12 Apr | Guilin → Chengdu        | 5.5 hours          |      £50 |     |
+| Fri 16 Apr | Chengdu → Xi'an         | 4 hours            |      £35 |     |
+| Sun 18 Apr | Xi'an → Beijing         | 4.5 hours          |      £60 |     |
+| Fri 23 Apr | London → Leeds          | 12:40, 2.5 hours   |      £29 | ✅  |
+| **Total**  |                         |                    | **£992** |     |
 
 ### Private Cars
 
