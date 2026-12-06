@@ -152,15 +152,16 @@
 
 ### Kansai Region
 
-- **Himeji:** 2 nights _Arrive: Thu 25 Mar 2027_
-  - _**Booked hotel:**_ [APA Hotel Himeji Ekikita](https://www.booking.com/hotel/jp/apa-himeji-eki-kita.html) - £39/night
-  - Otemae-dori castle approach, Himeji Castle illuminated at night
-  - Himeji Castle (UNESCO World Heritage Site) at opening and Kokoen Garden, Mount Shosha ropeway and Engyoji Temple
-
-- **Kobe:** 2 nights _Arrive: Sat 27 Mar 2027_
-  - _**Booked hotel:**_ [APA Hotel Kobe Sannomiya Ekimae](https://www.booking.com/hotel/jp/apa-hotel-kobe-sannomiya-ekimae.html) - £48/night
+- **Kobe:** 2 nights _Arrive: Thu 25 Mar 2027_
+  - _**Booked hotel:**_ [APA Hotel Kobe Sannomiya Ekimae](https://www.booking.com/hotel/jp/apa-hotel-kobe-sannomiya-ekimae.html) - £46/night
   - Kitano-cho historic district with Western-style houses, Nunobiki Herb Gardens and ropeway, Kobe beef dinner
-  - Kobe Port Tower and Harborland waterfront, Nankinmachi Chinatown, then Grand Sumo March Tournament final day (senshuraku) at EDION Arena Osaka (afternoon)
+  - Day trip to Himeji: Himeji Castle (UNESCO World Heritage Site) and Kokoen Garden, Mount Shosha ropeway and Engyoji Temple
+  - Kobe Port Tower and Harborland waterfront, Nankinmachi Chinatown
+
+- **Osaka:** 2 nights _Arrive: Sat 27 Mar 2027_
+  - _**Booked hotel:**_ [APA Hotel & Resort Midosuji Hommachi Ekimae Tower](https://www.booking.com/hotel/jp/apahoteru-rizoto-yu-tang-jin-ben-ting-yi-tawa.html) - £58/night
+  - Free afternoon / evening
+  - Grand Sumo March Tournament final day (senshuraku) at EDION Arena Osaka (afternoon)
 
 ### Hokuriku Region
 
@@ -290,7 +291,7 @@
 - **Imperial Palace:** Inner grounds of the Emperor's residence (Tokyo)
 - **Okayama Castle & Kurashiki:** Feudal Japan and Edo-era canals (Okayama)
 - **Dazaifu Tenmangu:** Historic shrine and Kyushu National Museum (Fukuoka)
-- **Himeji Castle:** UNESCO World Heritage samurai fortress (Himeji)
+- **Himeji Castle:** UNESCO World Heritage samurai fortress (day trip from Kobe)
 - **Samurai & Geisha Districts:** Traditional Japanese culture (Kanazawa)
 - **Gyeongbokgung Palace:** Joseon Dynasty royal palace (Seoul)
 - **DMZ:** Korean War division (Seoul)
@@ -328,16 +329,16 @@
 | Sun 28 Feb | Hue → Hanoi (overnight) | 20:35, 14-15 hours |       £245 | ✅  |
 | Sat 20 Mar | Tokyo → Okayama         | 3.5 hours          |       £119 |     |
 | Mon 22 Mar | Okayama → Fukuoka       | 2 hours            |        £96 |     |
-| Thu 25 Mar | Fukuoka → Himeji        | 2 hours            |       £105 |     |
-| Sat 27 Mar | Himeji → Kobe           | 40 mins            |         £6 |     |
-| Mon 29 Mar | Kobe → Kanazawa         | 3 hours            |       £123 |     |
+| Thu 25 Mar | Fukuoka → Kobe          | 2 hours 15 mins    |        £95 |     |
+| Sat 27 Mar | Kobe → Osaka            | 25 mins            |         £2 |     |
+| Mon 29 Mar | Osaka → Kanazawa        | 2.5 hours          |        £66 |     |
 | Wed 31 Mar | Kanazawa → Tokyo        | 3 hours            |       £123 |     |
 | Fri 9 Apr  | Hong Kong → Guilin      | 3.5 hours          |        £50 |     |
 | Mon 12 Apr | Guilin → Chengdu        | 5.5 hours          |        £50 |     |
 | Fri 16 Apr | Chengdu → Xi'an         | 4 hours            |        £35 |     |
 | Sun 18 Apr | Xi'an → Beijing         | 4.5 hours          |        £60 |     |
 | Fri 23 Apr | London → Leeds          | 12:40, 2.5 hours   |        £29 | ✅  |
-| **Total**  |                         |                    | **£1,063** |     |
+| **Total**  |                         |                    |   **£992** |     |
 
 ### Private Cars
 
@@ -373,28 +374,28 @@
 | Southeast Asia          |     25 |                £40 |     £1,007 |
 | Taiwan                  |      5 |                £64 |       £320 |
 | Philippines             |      6 |                £41 |       £243 |
-| Japan                   |     15 |                £51 |       £763 |
+| Japan                   |     15 |                £53 |       £797 |
 | South Korea             |      4 |                £73 |       £292 |
 | Greater China           |     17 |                £62 |     £1,062 |
-| **Total Accommodation** | **74** |            **£52** | **£3,879** |
+| **Total Accommodation** | **74** |            **£53** | **£3,913** |
 
 ### Transportation
 
 | Category                 | Approximate Cost |
 | ------------------------ | ---------------: |
 | Flights                  |           £2,171 |
-| Train Travel             |           £1,063 |
+| Train Travel             |             £992 |
 | Private Cars             |             £114 |
 | Boats                    |             £307 |
-| **Total Transportation** |       **£3,655** |
+| **Total Transportation** |       **£3,584** |
 
 ### Grand Total Estimate
 
 | Category       |   Estimate |
 | -------------- | ---------: |
-| Accommodation  |     £3,879 |
-| Transportation |     £3,655 |
-| **Trip Total** | **£7,534** |
+| Accommodation  |     £3,913 |
+| Transportation |     £3,584 |
+| **Trip Total** | **£7,497** |
 
 ### Additional Costs (Not Included)
 
@@ -408,9 +409,9 @@
 
 ### Complete Trip Budget
 
-**Core Costs (Accommodation + Transportation):** £7,534  
+**Core Costs (Accommodation + Transportation):** £7,497  
 **Additional Expenses:** £6,303 total  
-**Total Trip Budget:** £13,837
+**Total Trip Budget:** £13,800
 
 ---
 
@@ -483,8 +484,8 @@ _Base method: **Wise** account with linked Visa card (UK Wise cards are issued o
 | Tokyo (both stays) | APA Hotel Yamanote Otsuka Ekimae Tower | Laundromat on 20F: wash ¥500, dryer ¥100/30 min, cash only         |
 | Okayama            | Okayama Koraku Hotel                   | Coin laundry on 7F                                                 |
 | Fukuoka            | APA Hotel Fukuoka Tenjin Nishi         | Wash ¥300, dryer ¥100/30 min                                       |
-| Himeji             | APA Hotel Himeji Ekikita               | Wash ¥500, dryer ¥100/30 min                                       |
 | Kobe               | APA Hotel Kobe Sannomiya Ekimae        | Paid laundromat on 1F                                              |
+| Osaka              | APA Hotel & Resort Midosuji Hommachi   | Laundromat on B1F (price not listed)                               |
 | Kanazawa           | APA Hotel Kanazawa Chuo                | Paid laundromat (floor/price not listed)                           |
 | Seoul              | Grid Inn Hotel                         | Free washer and dryer in basement, detergent provided              |
 | Chengdu            | CYBO Station SSAW Hotel                | Free laundry room on 6F (2 washers, 2 dryers), detergent provided  |
