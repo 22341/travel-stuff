@@ -400,7 +400,7 @@
 
 - **Meals & Drinks:** £50/day = £3,800 total
 - **Activities & Attractions:** £15/day = £1,140 total
-- **Visas:** £36 total (Cambodia e-Visa + South Korea K-ETA)
+- **Visas:** £30 total (Cambodia e-Visa)
 - **Travel Insurance:** £239 total (Holiday Extras)
 - **Airalo Asia eSIM:** £55 total
 - **Shopping & Souvenirs:** £300 total
@@ -409,8 +409,8 @@
 ### Complete Trip Budget
 
 **Core Costs (Accommodation + Transportation):** £7,534  
-**Additional Expenses:** £6,330 total  
-**Total Trip Budget:** £13,864
+**Additional Expenses:** £6,324 total  
+**Total Trip Budget:** £13,858
 
 ---
 
@@ -424,7 +424,7 @@
 | Taiwan      | 90 Days                             | Must complete an [Online Arrival Card](https://twac.immigration.gov.tw/) within 72 hours before arrival.                                                                                                                                                                                                                                                                                                                                                                                                                                        |
 | Philippines | 30 Days                             | Must register on the [eTravel platform](https://etravel.gov.ph/) within 72 hours before arrival.                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | Japan       | 90 Days                             | Standard entry; may be asked for proof of onward travel.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| South Korea | 90 Days                             | [K-ETA (Korea Electronic Travel Authorization)](https://www.k-eta.go.kr) required - the temporary exemption for UK citizens expires 31 December 2026, so K-ETA is mandatory for your April 2027 visit. Apply online before travel (approx. £6, valid 3 years).                                                                                                                                                                                                                                                                                  |
+| South Korea | 90 Days                             | K-ETA not required. Complete the free [e-Arrival Card](https://www.e-arrivalcard.go.kr) within 72 hours before arrival. |
 | Hong Kong   | 180 Days                            | Standard entry.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 | China       | 30 Days (visa-free for UK citizens) | Complete the free [Online Arrival Card](https://s.nia.gov.cn/ArrivalCardFillingPC/) before entering at Hong Kong West Kowloon (beware fake sites that charge). Passport needs 2 blank pages. Hotels register you with local police automatically. |
 
