@@ -402,15 +402,15 @@
 - **Activities & Attractions:** £15/day = £1,140 total
 - **Visas:** £23 total (Cambodia e-Visa)
 - **Travel Insurance:** £239 total (Holiday Extras)
-- **Airalo Asia eSIM:** £55 total
+- **Airalo Asia eSIM:** £41 total
 - **Shopping & Souvenirs:** £300 total
 - **Local Transport:** £10/day = £760 total
 
 ### Complete Trip Budget
 
 **Core Costs (Accommodation + Transportation):** £7,534  
-**Additional Expenses:** £6,317 total  
-**Total Trip Budget:** £13,851
+**Additional Expenses:** £6,303 total  
+**Total Trip Budget:** £13,837
 
 ---
 
