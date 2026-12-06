@@ -60,7 +60,7 @@
 - **Hoi An:** 2 nights (by flight and private car) _Arrive: Sun 21 Feb 2027_
   - _**Booked hotel:**_ [Little Town Villa](https://www.booking.com/hotel/vn/little-town-villa.html) - £32/night
   - Free afternoon / ancient town UNESCO site
-  - My Son Sanctuary half day trip
+  - My Son Sanctuary half day trip (optional)
 
 - **Da Nang:** 3 nights (by private car) _Arrive: Tue 23 Feb 2027_
   - _**Booked hotel:**_ [Estrella Boutique Hotel](https://www.booking.com/hotel/vn/estrella-boutique.html) - £50/night
@@ -208,13 +208,13 @@
   - _**Booked hotel:**_ [O-LIVE Social Hotel Downtown](https://www.booking.com/hotel/cn/gui-lin-di-zhong-hai-jiu-dian.en-gb.html) - £48/night
   - Reed Flute Cave and Elephant Trunk Hill, Two Rivers and Four Lakes night cruise with cormorant fishing show
   - Li River cruise to Yangshuo, West Street night market
-  - Yangshuo countryside: Yulong River bamboo rafting, Xianggong Hill viewpoint, Xingping and the 20-yuan note view
+  - Yangshuo countryside: Yulong River bamboo rafting, Xianggong Hill viewpoint, Xingping and the 20-yuan note view (optional)
 
 - **Chengdu:** 4 nights (by train) _Arrive: Mon 12 Apr 2027_
   - _**Booked hotel:**_ [CYBO Station SSAW Hotel Chunxi Road Tianfu Square](https://www.booking.com/hotel/cn/cheng-du-tian-fu-yan-chang-chun-xi-lu-jun-ting-shang-pin-jiu-dian.en-gb.html) - £33/night
   - Chunxi Road and Taikoo Li, Sichuan hot pot dinner
   - Giant Panda Breeding Research Base at opening, People's Park and Heming Teahouse, Wuhou Shrine and Jinli Ancient Street at dusk
-  - Leshan Giant Buddha day trip
+  - Leshan Giant Buddha day trip (optional)
   - Kuanzhai Alley, Wenshu Monastery and teahouse, Sichuan Opera face-changing show at Shufeng Yayun
 
 - **Xi'an:** 2 nights (by train) _Arrive: Fri 16 Apr 2027_
@@ -224,7 +224,7 @@
 
 - **Beijing:** 4 nights (by train) _Arrive: Sun 18 Apr 2027_
   - _**Booked hotel:**_ [Happy Dragon Alley Hotel Beijing Tian An Men Forbidden City](https://www.booking.com/hotel/cn/dragon-house.html) - £66/night
-  - Hutong walk (Nanluoguxiang and Shichahai), Peking duck dinner
+  - Hutong walk (Nanluoguxiang and Shichahai)
   - Great Wall of China (Mutianyu section)
   - Tiananmen Square, Forbidden City, Jingshan Park view over the palace roofs
   - Temple of Heaven, Lama Temple
@@ -416,16 +416,16 @@
 
 ## Visa Requirements
 
-| Country     | Stay Limit                          | Special Requirement                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| ----------- | ----------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Malaysia    | 90 Days                             | Must submit the [MDAC (Digital Arrival Card)](https://imigresen-online.imi.gov.my/mdac/main) 3 days before arrival.                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| Cambodia    | 30 Days (e-Visa)                    | [e-Visa](https://www.evisa.gov.kh/) required (approx. £23). Also must complete [e-Arrival Card](https://arrival.gov.kh/) within 7 days before arrival (free).                                                                                                                                                                                                                                                                                                                                                                                   |
-| Vietnam     | 45 Days                             | UK citizens are visa-free for up to 45 days (in place since August 2023), including entry by land/river border. Check the departure date stamped in your passport on arrival is 45 days later - it can't be corrected afterwards.                                                                                                                                                                                                                                                                                                               |
-| Taiwan      | 90 Days                             | Must complete an [Online Arrival Card](https://twac.immigration.gov.tw/) within 72 hours before arrival.                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| Philippines | 30 Days                             | Must register on the [eTravel platform](https://etravel.gov.ph/) within 72 hours before arrival.                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| Japan       | 90 Days                             | Standard entry; may be asked for proof of onward travel.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| South Korea | 90 Days                             | K-ETA not required. Complete the free [e-Arrival Card](https://www.e-arrivalcard.go.kr) within 72 hours before arrival. |
-| Hong Kong   | 180 Days                            | Standard entry.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
+| Country     | Stay Limit                          | Special Requirement                                                                                                                                                                                                                               |
+| ----------- | ----------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Malaysia    | 90 Days                             | Must submit the [MDAC (Digital Arrival Card)](https://imigresen-online.imi.gov.my/mdac/main) 3 days before arrival.                                                                                                                               |
+| Cambodia    | 30 Days (e-Visa)                    | [e-Visa](https://www.evisa.gov.kh/) required (approx. £23). Also must complete [e-Arrival Card](https://arrival.gov.kh/) within 7 days before arrival (free).                                                                                     |
+| Vietnam     | 45 Days                             | UK citizens are visa-free for up to 45 days (in place since August 2023), including entry by land/river border. Check the departure date stamped in your passport on arrival is 45 days later - it can't be corrected afterwards.                 |
+| Taiwan      | 90 Days                             | Must complete an [Online Arrival Card](https://twac.immigration.gov.tw/) within 72 hours before arrival.                                                                                                                                          |
+| Philippines | 30 Days                             | Must register on the [eTravel platform](https://etravel.gov.ph/) within 72 hours before arrival.                                                                                                                                                  |
+| Japan       | 90 Days                             | Standard entry; may be asked for proof of onward travel.                                                                                                                                                                                          |
+| South Korea | 90 Days                             | K-ETA not required. Complete the free [e-Arrival Card](https://www.e-arrivalcard.go.kr) within 72 hours before arrival.                                                                                                                           |
+| Hong Kong   | 180 Days                            | Standard entry.                                                                                                                                                                                                                                   |
 | China       | 30 Days (visa-free for UK citizens) | Complete the free [Online Arrival Card](https://s.nia.gov.cn/ArrivalCardFillingPC/) before entering at Hong Kong West Kowloon (beware fake sites that charge). Passport needs 2 blank pages. Hotels register you with local police automatically. |
 
 **Important Notes:**
