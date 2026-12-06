@@ -24,5 +24,4 @@ npm-debug.log*
 # Coverage files
 coverage
 
-public/itineraries/mum.md
-public/itineraries/andalucia-backup.md
+public/itineraries/archive

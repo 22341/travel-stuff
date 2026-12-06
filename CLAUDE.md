@@ -12,9 +12,9 @@ Personal travel site (React 19 + Vite + React Router 8, TypeScript 6), deployed 
   - `url: ""` renders a disabled, non-clickable pill (no "coming soon" text, styling alone signals it). Real URLs open in a new tab.
   - The owner uses Google My Maps `/edit?mid=…` links on purpose. Don't convert them to `/viewer`.
 - **Not for search engines**: `vercel.json` sends `X-Robots-Tag: noindex, nofollow` on every path (covers the raw `.md` files too), backed up by a robots meta tag in `index.html`. Don't add a `robots.txt` `Disallow`: it stops crawlers from seeing the noindex.
-- Some itinerary files are gitignored on purpose (`mum.md`, `andalucia-backup.md`).
+- Private or retired itineraries live in `public/itineraries/archive/`, which is gitignored on purpose (so never deployed).
 - **PWA**: `vite-plugin-pwa` in `vite.config.ts` (`autoUpdate`) precaches the app shell, icons and every `public/itineraries/*.md`, so the installed app works offline.
-  - The gitignored itineraries are in `globIgnores`. Add any new private file there too.
+  - `globIgnores` excludes `**/itineraries/archive/**` so local builds match the deploy. Put new private files in `archive/` rather than adding entries.
   - Icons are PNGs in `public/icons/` (lavender globe: navy lucide `Globe2` on `#f0eef8`), rendered from SVG with headless Chrome.
   - The service worker is registered in `src/main.tsx` via `virtual:pwa-register` (`injectRegister: false`). Because of that, `workbox.skipWaiting`/`clientsClaim` must stay set explicitly: autoUpdate only adds them when `injectRegister` is "auto", and without them a new worker waits forever on Android. The page reloads itself when a new deploy's worker activates, and it checks for updates on every `visibilitychange` (Android resumes PWAs from memory without relaunching them).
   - `vercel.json`'s rewrite excludes the PWA files (`icons/`, `manifest.webmanifest`, `sw.js`, `workbox-*`). Keep that list in step if the output files change.

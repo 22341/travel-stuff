@@ -43,10 +43,7 @@ export default defineConfig({
       workbox: {
         globPatterns: ["**/*.{js,css,html,ico,png,svg,md}"],
         // Gitignored on purpose, so never deployed; keep local builds the same.
-        globIgnores: [
-          "**/itineraries/mum.md",
-          "**/itineraries/andalucia-backup.md",
-        ],
+        globIgnores: ["**/itineraries/archive/**"],
         navigateFallback: "/index.html",
         // autoUpdate only sets these itself when injectRegister is "auto".
         // Without them a new worker waits until every tab and the installed
