@@ -84,7 +84,7 @@
   - _**Booked hotel:**_ [Centre Point Hanoi Hotel](https://www.booking.com/hotel/vn/centre-point-hanoi.html) - £42/night
   - Old Quarter exploration, Hoan Kiem Lake and Ngoc Son Temple, Thang Long Water Puppet Theatre
   - Ho Chi Minh Mausoleum and One Pillar Pagoda, Imperial Citadel of Thang Long, Temple of Literature
-  - Day trip to Ninh Binh (Tràng An Landscape Complex, Hoa Lu, Mua Cave)
+  - Day trip to Ninh Binh (Tràng An Landscape Complex, Hoa Lu, Mua Cave) (optional)
   - _Ha Long Bay cruise: Dragon Pearl Junk_
   - Hoan Kiem walking street and weekend night market, street food evening walking tour
 
