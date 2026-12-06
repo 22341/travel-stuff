@@ -159,8 +159,8 @@
 
 - **Osaka:** 2 nights _Arrive: Sat 27 Mar 2027_
   - _**Booked hotel:**_ [APA Hotel & Resort Midosuji Hommachi Ekimae Tower](https://www.booking.com/hotel/jp/apahoteru-rizoto-yu-tang-jin-ben-ting-yi-tawa.html) - £58/night
-  - Free afternoon / evening
-  - Grand Sumo March Tournament final day (senshuraku) at EDION Arena Osaka (afternoon)
+  - Free afternoon / evening (possibly Hanshin Tigers vs Hiroshima Toyo Carp)
+  - Grand Sumo March Tournament final day (senshuraku) at EDION Arena Osaka (tickets on sale Sat 6 Feb through Ticket Oosumo English)
 
 ### Hokuriku Region
 
