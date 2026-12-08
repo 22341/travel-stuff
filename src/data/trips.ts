@@ -69,4 +69,14 @@ export const trips: Trip[] = [
     description: "Bergamo · Verona · Bologna + more",
     accentColor: "#121ebb",
   },
+  {
+    slug: "new-york-2029",
+    title: "60 in 2029",
+    year: 2029,
+    startDate: "2029-02-23",
+    tentative: true,
+    tags: ["New York", "Old Age", "8 days"],
+    description: "Manchester · New York · Connecticut",
+    accentColor: "#0cac2e",
+  },
 ];
