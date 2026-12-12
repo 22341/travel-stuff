@@ -52,10 +52,10 @@
 
 - **Ho Chi Minh City:** 4 nights (by private car) _Arrive: Wed 17 Feb 2027_
   - _**Booked hotel:**_ [Ben Thanh Retreats Hotel](https://www.booking.com/hotel/vn/ben-thanh-retreats.html) - £40/night
-  - Free afternoon
-  - War Remnants Museum, Independence Palace, Saigon Commando Museum (secret weapon cellar) and Tan Dinh pink church
-  - Notre-Dame Cathedral and Central Post Office, Book Street, Nguyen Hue Walking Street and The Cafe Apartment, Ben Thanh Market
-  - Cholon Lantern Festival: Binh Tay Market, Thien Hau Temple, Hao Sy Phuong alley
+  - Ben Thanh Market
+  - Saigon Commando weapons cellar, Independence Palace, Tao Dan Park, War Remnants Museum, Tan Dinh church
+  - Notre-Dame Cathedral and Central Post Office, Book Street, Nguyen Hue Walking Street, The Cafe Apartment
+  - Cholon: Lantern Festival, Binh Tay Market, Thien Hau Temple, Hao Sy Phuong alley, Grab to Thảo Điền for beers
 
 - **Hoi An:** 2 nights (by flight and private car) _Arrive: Sun 21 Feb 2027_
   - _**Booked hotel:**_ [Little Town Villa](https://www.booking.com/hotel/vn/little-town-villa.html) - £32/night
@@ -82,10 +82,10 @@
 
 - **Hanoi:** 5 nights _Arrive: Mon 1 Mar 2027_
   - _**Booked hotel:**_ [Centre Point Hanoi Hotel](https://www.booking.com/hotel/vn/centre-point-hanoi.html) - £42/night
-  - Old Quarter exploration, Hoan Kiem Lake and Ngoc Son Temple, Thang Long Water Puppet Theatre
-  - Ho Chi Minh Mausoleum and One Pillar Pagoda, Imperial Citadel of Thang Long, Temple of Literature
-  - Day trip to Ninh Binh (Tràng An Landscape Complex, Hoa Lu, Mua Cave) (optional)
-  - _Ha Long Bay cruise: Dragon Pearl Junk_
+  - Old Quarter exploration (Hỏa Lò Prison Museum, Hanoi Opera House), Hoan Kiem Lake, Ngoc Son Temple, Train Street
+  - Ho Chi Minh Mausoleum and One Pillar Pagoda, Temple of Literature, Museum (Ethnology or War)
+  - Imperial Citadel of Thang Long, Trúc Bạch Lake, Trấn Quốc Pagoda
+  - Ha Long Bay cruise: Dragon Pearl Junk
   - Hoan Kiem walking street and weekend night market, street food evening walking tour
 
 ---
@@ -263,7 +263,6 @@
 
 - **Batu Caves:** Limestone cave temples (Kuala Lumpur)
 - **Mekong Delta:** Floating markets and river landscapes (Vietnam)
-- **Ninh Binh:** Tràng An karst landscapes and river caves (Vietnam)
 - **Ha Long Bay:** Limestone karsts and emerald waters (Vietnam)
 - **Jiufen & Shifen:** Mountain villages and waterfalls (Taiwan)
 - **Taal Volcano:** Crater lake views from Tagaytay (Philippines)
