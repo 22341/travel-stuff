@@ -27,7 +27,7 @@
   - _**Booked hotel:**_ [Verdant Hill Hotel Kuala Lumpur](https://www.booking.com/hotel/my/verdant-hill-kuala-lumpur.en-gb.html) - £53/night
   - Petronas Towers Skybridge and KLCC Park, Uniqlo at Suria KLCC, Pavilion KL Chinese New Year decorations, Jalan Alor street food dinner
   - Batu Caves, Little India (Brickfields)
-  - Islamic Arts Museum, Merdeka Square and Masjid Jamek, Chinatown (Petaling Street, Kwai Chai Hong)
+  - Merdeka Maybank Tower, Merdeka Square and Masjid Jamek, Chinatown (Petaling Street, Kwai Chai Hong)
   - _Public holiday: Chinese New Year replacement holiday Mon 8 Feb (festive crowds, some Chinatown shops may be closed); Ramadan begins the same day_
 
 ### Cambodia
