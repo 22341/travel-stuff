@@ -73,9 +73,8 @@
 * **Getting there (Fri 15 Jan, arrive 14:25):** Airtrain from the Domestic Terminal to Roma Street (28 minutes, about A$19-22), then a short walk. Uber about A$35-45
 * **Getting away (Mon 18 Jan):** Uber/taxi to Hanworth House, East Brisbane for The Great Southern check-in - book for about 07:30 (see Phase 3)
 * **Laundry:** Washer and dryer in every suite, included
-* **Planned (tickets not yet bought):** Big Bash League - Brisbane Heat v Sydney Thunder, The Gabba, Sun 17 Jan 2027
+* **Booked - Big Bash League (£43.16):** Brisbane Heat v Sydney Thunder, The Gabba, Sun 17 Jan 2027
   * Start 18:15 Brisbane time (gates 16:45) - the 19:15 shown on some listings is Sydney/Melbourne time (AEDT)
-  * Ticketek is the only authorised ticket agent
 * **Note:** The Great Southern does not leave from Roma Street - see Phase 3 for the check-in location
 * South Bank Parklands and Streets Beach
 * Lone Pine Koala Sanctuary
@@ -239,10 +238,10 @@
 
 | Event | Venue | Date | Cost |
 |-------|-------|------|------|
-| Big Bash League: Brisbane Heat v Sydney Thunder | The Gabba, Brisbane | Sun 17 Jan 2027 | Not yet bought |
+| Big Bash League: Brisbane Heat v Sydney Thunder | The Gabba, Brisbane | Sun 17 Jan 2027 | £43.16 |
 | Australian Open | Rod Laver Arena, Melbourne | Mon 25 Jan 2027 | £68.68 |
 | Australian Open | Rod Laver Arena, Melbourne | Wed 27 Jan 2027 | £144.85 |
-| **Total Events (booked)** | | | **£213.53** |
+| **Total Events** | | | **£256.69** |
 
 ### Daily Spending Money Estimate
 
@@ -261,17 +260,16 @@
 | Flights | £1,771 |
 | Accommodation | £2,065 |
 | Train, Cruise & Ground Transport | £2,637 |
-| Events & Attractions | £214 |
+| Events & Attractions | £257 |
 | Daily Spending Money | £1,980 |
-| **TOTAL** | **£8,667** |
-
-*Excludes the Big Bash ticket (not yet bought).*
+| **TOTAL** | **£8,710** |
 
 ---
 
 ## Travel Tips
 
-* **Visa Requirements:** Check if you need an ETA for Australia and entry requirements for Singapore
+* **Singapore entry:** Submit the free SG Arrival Card within 3 days before arrival, including arrival day (from Thu 7 Jan for your Sat 9 Jan landing). Use only the official ICA site (eservices.ica.gov.sg/sgarrivalcard, address must end ica.gov.sg) or the MyICA app - never pay a third-party site
+* **Australia entry:** A visa is required before you fly - choose either the free eVisitor (subclass 651, online via Home Affairs) or the A$20 ETA (subclass 601, Australian ETA app only). Apply from outside Australia via official Home Affairs channels only (immi.homeaffairs.gov.au) and use the passport you'll travel on
 * **Travel Insurance:** Essential for 34-day trip including cruise
 * **Best Time:** January-February is Australian summer - perfect for beaches and outdoor activities
 * **Currency:** Singapore Dollar (SGD) and Australian Dollar (AUD) - notify your bank
