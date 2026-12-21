@@ -35,7 +35,7 @@ export const mapGroups: MapGroup[] = [
     maps: [
       {
         title: "Singapore",
-        url: "",
+        url: "https://www.google.com/maps/d/edit?mid=1qL2PSXD2nF0nexLLw6HZj5qRzALr9j8&usp=sharing",
       },
       {
         title: "Sydney",
