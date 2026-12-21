@@ -51,7 +51,7 @@ export const mapGroups: MapGroup[] = [
       },
       {
         title: "Melbourne",
-        url: "",
+        url: "https://www.google.com/maps/d/edit?mid=1IlipCTpP6kaEivWUuZU4pZnD7asKYzw&ll=-37.81849596867947%2C144.9448887222996&z=15",
       },
     ],
   },
