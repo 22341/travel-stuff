@@ -43,15 +43,19 @@ export const mapGroups: MapGroup[] = [
       },
       {
         title: "Brisbane",
-        url: "",
+        url: "https://www.google.com/maps/d/edit?mid=1N8NSu9ZQvsHZMcadwpUhSMW0FcYF7dM&ll=-27.46753985849375%2C153.019579&z=18",
       },
       {
         title: "Adelaide",
-        url: "",
+        url: "https://www.google.com/maps/d/edit?mid=1Y1sc7KGZ7wHL-FqDXY5iVVtM7FjXR_w&ll=-34.92355335239462%2C138.5969471&z=18",
       },
       {
         title: "Melbourne",
         url: "https://www.google.com/maps/d/edit?mid=1IlipCTpP6kaEivWUuZU4pZnD7asKYzw&ll=-37.81849596867947%2C144.9448887222996&z=15",
+      },
+      {
+        title: "Tasmania",
+        url: "https://www.google.com/maps/d/edit?mid=1bftxoNGKIZXUaPpWLZNvYmBuPlKk4pE&ll=54.97111101721511%2C-3.4359725000000108&z=6",
       },
     ],
   },
@@ -171,7 +175,7 @@ export const mapGroups: MapGroup[] = [
       },
       {
         title: "Brussels",
-        url: "",
+        url: "https://www.google.com/maps/d/edit?mid=1H1p36hLWdsUy_Y9oBetD0nSeyug3VfI&ll=50.84868765034315%2C4.363131099999982&z=18",
       },
     ],
   },
