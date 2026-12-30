@@ -142,7 +142,7 @@ export const mapGroups: MapGroup[] = [
     ],
   },
   {
-    heading: "Southeast Asia Phase 3 (Neil)",
+    heading: "Southeast Asia Phase 3",
     maps: [
       {
         title: "Hong Kong",
